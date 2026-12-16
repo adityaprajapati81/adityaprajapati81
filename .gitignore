@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+media/
+.venv/
+venv/
+staticfiles/
+.env
